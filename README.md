@@ -1,4 +1,4 @@
-<img src="assets/terminal.svg" width="770" alt="Terminal recording: senior backend engineer; at work Java, Spring Boot, Kafka, PostgreSQL, Kubernetes; open source in Rust with Tokio, Axum, rustls; Resguardo refuses a request carrying an AWS key with 403 SENSITIVE_DATA and the signed audit log verifies OK. It types, scans, blocks and clears in a loop">
+<img src="assets/terminal.svg" width="770" alt="Terminal recording: Christian Ivanov del Real, senior backend engineer; at work Java, Spring Boot, Kafka, PostgreSQL, Kubernetes; open source in Rust with Tokio, Axum, rustls; Resguardo refuses a request carrying an AWS key with 403 SENSITIVE_DATA and the signed audit log verifies OK. It types, scans, blocks and clears in a loop">
 
 **Senior Backend Engineer** · Java in production · Rust in open source
 
