@@ -1,17 +1,18 @@
-<img src="assets/terminal.svg" width="620" alt="Terminal: senior backend engineer, Java, Spring Boot, Kafka, PostgreSQL, Kubernetes; Resguardo refuses a request carrying an AWS key with 403 SENSITIVE_DATA and the signed audit log verifies OK">
+<img src="assets/terminal.svg" width="620" alt="Terminal: senior backend engineer; at work Java, Spring Boot, Kafka, PostgreSQL, Kubernetes; open source in Rust with Tokio, Axum, rustls; Resguardo refuses a request carrying an AWS key with 403 SENSITIVE_DATA and the signed audit log verifies OK">
 
-**Senior Backend Engineer** · Java · Spring Boot · Kafka · PostgreSQL · Kubernetes
+**Senior Backend Engineer** · Java in production · Rust in open source
 
-8+ years designing and running backend services for high-volume,
-real-time sports data platforms. I care about correctness, security
-and systems that are easy to operate.
+8+ years designing and running Java services (Spring Boot, Kafka, PostgreSQL,
+Kubernetes) for high-volume, real-time sports data platforms. In Rust I build
+security tooling, tested and released like production software.
+I care about correctness, security and systems that are easy to operate.
 
 **Open to** senior backend roles  
 **Contact** [LinkedIn](https://www.linkedin.com/in/christian-ivanov-del-real-11552643) · [Blog](https://christianivanov.github.io)
 
 ### Open source
 
-Side projects where I go deep on security engineering (written in Rust):
+Security tooling I design and maintain, written in Rust:
 
 - **[Resguardo](https://github.com/christianivanov/resguardo)**: HTTP egress gateway for LLM APIs.
   Request scanning and redaction, policy enforcement, streaming, hash-chained signed audit log,
