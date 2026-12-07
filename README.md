@@ -19,3 +19,9 @@ Security tooling I design and maintain, written in Rust:
   reproducible releases with provenance attestations.
 - **[Probative](https://github.com/christianivanov/probative)**: reproduces memory-safety
   vulnerability reports in a sandbox and issues a signed verdict anyone can re-run.
+
+Developer tooling, also in Rust:
+
+- **[jloop](https://github.com/christianivanov/jloop)**: fast Java test feedback for AI coding
+  agents. Compiles Maven projects without Maven, runs only the tests a change affects and returns
+  a summary short enough for an agent to read. In early development.
