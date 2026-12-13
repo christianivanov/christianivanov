@@ -25,3 +25,7 @@ Developer tooling, also in Rust:
 - **[jloop](https://github.com/christianivanov/jloop)**: fast Java test feedback for AI coding
   agents. Compiles Maven projects without Maven, runs only the tests a change affects and returns
   a summary short enough for an agent to read. In early development.
+- **[molde](https://github.com/christianivanov/molde)**: measures how much of a crate's behavior
+  its tests actually determine. AI agents rebuild the code from the tests alone; every behavioral
+  difference from the original is a gap in the spec, with a proposed test to close it. Research
+  prototype, in early development.
