@@ -29,3 +29,10 @@ Developer tooling, also in Rust:
   its tests actually determine. AI agents rebuild the code from the tests alone; every behavioral
   difference from the original is a gap in the spec, with a proposed test to close it. Research
   prototype, in early development.
+
+Creative coding:
+
+- **[verbia](https://github.com/christianivanov/verbia)**: Conway's Game of Life where every
+  cell is a word. Words survive, blend and die by their neighbours and by what they mean
+  (word embeddings), and a small local language model turns the phrases the board produces into
+  verse. A terminal piece in Rust, in English and Spanish.
