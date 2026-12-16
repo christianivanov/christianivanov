@@ -1,7 +1,6 @@
 **Senior Backend Engineer** · Java in production · Rust in open source
 
-8+ years designing and running Java services (Spring Boot, Kafka, PostgreSQL,
-Kubernetes) for high-volume, real-time sports data platforms. In Rust I build
+8+ years designing and running Java services for high-volume, real-time sports data platforms. In Rust I build
 security tooling, tested and released like production software.
 I care about correctness, security and systems that are easy to operate.
 
