@@ -21,7 +21,7 @@ Security tooling I design and maintain, written in Rust:
 
 Performance tooling, in Java:
 
-- **[flightcheck](https://github.com/christianivanov/flightcheck)** *(in progress)*: catches
+- **[flightcheck](https://github.com/christianivanov/flightcheck)**: catches
   performance regressions in Java pull requests. Records JUnit scenarios with JDK Flight Recorder
   on `main` and on the PR, compares allocations, I/O, lock contention and exceptions with proper
   statistics, points at the changed lines, and explains the finding in a PR comment.
