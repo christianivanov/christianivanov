@@ -36,9 +36,9 @@ Developer tooling, also in Rust:
 
 ### After hours
 
-I play video games in my spare time. Now I'm also making one.
+I'm passionate about video games: I play them in my spare time, and now I'm making my own.
 
-<a href="https://github.com/christianivanov/sima"><img src="assets/sima.webp" width="680" alt="Sima: a skeleton king rises from the floor of a flooded crypt, roars, and later bursts into light"></a>
+<a href="https://github.com/christianivanov/sima"><img src="assets/sima.webp" width="680" alt="Sima: a skeleton king rises from the floor of a crypt and roars, a horde breaks against a frost nova, and the king bursts into light"></a>
 
 - **[Sima](https://github.com/christianivanov/sima)**: a bottomless baroque action RPG that runs in a
   browser tab. A dependency-free Rust core in WebAssembly and a custom WebGPU renderer, with no
