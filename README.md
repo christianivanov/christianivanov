@@ -43,7 +43,7 @@ I play video games in my spare time. Now I'm also making one.
 <a href="https://github.com/christianivanov/sima"><img src="assets/sima.webp" width="680" alt="Sima: a skeleton king rises from the floor of a flooded crypt, roars, and later bursts into light"></a>
 
 - **[Sima](https://github.com/christianivanov/sima)**: a bottomless baroque action RPG that runs in a
-  browser tab. A dependency-free Rust core in WebAssembly and a hand-written WebGPU renderer, with no
+  browser tab. A dependency-free Rust core in WebAssembly and a custom WebGPU renderer, with no
   engine and no asset files: every creature, sound and note of music is computed. Light is a rule of
   the game: it decides who is exposed and who is hidden, and you can blow it out so the dead fight
   for you. In English and Spanish.
