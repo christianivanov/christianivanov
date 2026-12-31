@@ -38,13 +38,14 @@ Developer tooling, also in Rust:
 
 I'm passionate about video games: I play them in my spare time, and now I'm making my own.
 
-<a href="https://github.com/christianivanov/sima"><img src="assets/sima-clip.webp" width="680" alt="Sima: a skeleton king rises from the floor of a crypt, a horde breaks against a frost nova, the forge burns, and the king bursts into light"></a>
+<a href="https://github.com/christianivanov/sima"><img src="assets/sima-clip.webp" width="680" alt="Sima: a sorceress crosses a crypt, a skeleton king climbs out of his grave, rows of blasts march across the arena, a fight in the forge, a frozen vigil, and the king bursting into light"></a>
 
 - **[Sima](https://github.com/christianivanov/sima)**: a bottomless baroque action RPG that runs in a
   browser tab. A dependency-free Rust core in WebAssembly and a custom WebGPU renderer, with no
   engine and no asset files: every creature, sound and note of music is computed. Light is a rule of
   the game: it decides who is exposed and who is hidden, and you can blow it out so the dead fight
-  for you. In English and Spanish.
+  for you. Every day there is one dungeon, the same for everyone, and one life to go down it.
+  [Play it](https://christianivanov.github.io/sima/), in English and Spanish.
 - **[verbia](https://github.com/christianivanov/verbia)**: Conway's Game of Life where every
   cell is a word. Words survive, blend and die by their neighbours and by what they mean
   (word embeddings), and a small local language model turns the phrases the board produces into
