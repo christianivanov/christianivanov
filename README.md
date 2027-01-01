@@ -40,6 +40,11 @@ I'm passionate about video games: I play them in my spare time, and now I'm maki
 
 <a href="https://github.com/christianivanov/sima"><img src="assets/sima-clip.webp" width="680" alt="Sima: a sorceress crosses a crypt, a colossus of melted wax with a bell for a head rises from the floor, she blows out her candles and its blue eye opens, a fight in the forge, a frozen vigil, and the colossus bursting into light"></a>
 
+- **[Shadeweaver](https://github.com/christianivanov/shadeweaver)**: a WebGPU engine for top-down
+  action games where light is data the game can read. Real-time global illumination with radiance
+  cascades, 2,000 enemies with their own shadows at 60 fps on a 2017 laptop with integrated
+  graphics, and no dependencies. Every number in its README can be measured again on your own
+  machine. MIT.
 - **[Sima](https://github.com/christianivanov/sima)**: a bottomless baroque action RPG that runs in a
   browser tab. A dependency-free Rust core in WebAssembly and a custom WebGPU renderer, with no
   engine and no asset files: every creature, sound and note of music is computed. Light is a rule of
